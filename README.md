@@ -8,7 +8,7 @@
 
 | | Link |
 |---|---|
-| **Streamlit app** | _Paste your deployed link here_ |
+| **Streamlit app** |(https://agnewstextproject-utgqp4axe9japvaznyjeapp.streamlit.app/)|
 
 <!-- After deploying, replace the text in the table with:
 [Open NewsDesk](https://your-app-name.streamlit.app) -->
